@@ -161,7 +161,9 @@
 {"recipe": "apk-openssh", "image": "alpine", "image_ver": "3.24"},
 {"recipe": "apk-dropbear", "image": "alpine", "image_ver": "3.24"},
 {"recipe": "apk-openssh", "image": "alpine", "image_ver": "edge"},
+{"recipe": "apk-openssh", "image": "alpine", "image_ver": "3.25"},
 {"recipe": "apk-dropbear", "image": "alpine", "image_ver": "edge"},
+{"recipe": "apk-dropbear", "image": "alpine", "image_ver": "3.25"},
 {"recipe": "apt-openssh", "image": "debian", "image_ver": "buster-slim", "profiles": ["mozilla-modern", "mozilla-intermediate", "secure-secure-shell", "cis-benchmark", "ssh-audit-ubuntu-24.04", "ssh-audit-ubuntu-22.04", "ssh-audit-debian-12", "ssh-audit-ubuntu-20.04", "ssh-audit-rhel-7", "ssh-audit-ubuntu-16.04", "compression-no", "terrapin-no-chacha20", "terrapin-no-etm", "terrapin-no-chacha20-no-etm", "google-cos", "ssh-audit-2023", "dev-sec", "dev-sec-no-compression", "dev-sec-2017", "dev-sec-puppet-ciphers", "dev-sec-puppet-ciphers-ctr", "dev-sec-puppet-kex", "ansible-lockdown-rhel7-cis", "ansible-lockdown-rhel7-cis-2021", "ansible-lockdown-rhel7-cis-2021-no-compression"]},
 {"recipe": "apt-dropbear", "image": "debian", "image_ver": "buster-slim"},
 {"recipe": "apt-openssh", "image": "debian", "image_ver": "bullseye-slim", "profiles": ["mozilla-modern", "mozilla-intermediate", "secure-secure-shell", "cis-benchmark", "ssh-audit-ubuntu-24.04", "ssh-audit-ubuntu-22.04", "ssh-audit-debian-12", "ssh-audit-ubuntu-20.04", "ssh-audit-rhel-7", "ssh-audit-ubuntu-16.04", "compression-no", "terrapin-no-chacha20", "terrapin-no-etm", "terrapin-no-chacha20-no-etm", "google-cos", "ssh-audit-2023", "dev-sec", "dev-sec-no-compression", "dev-sec-2017", "dev-sec-puppet-ciphers", "dev-sec-puppet-ciphers-ctr", "dev-sec-puppet-kex", "ansible-lockdown-rhel7-cis", "ansible-lockdown-rhel7-cis-2021", "ansible-lockdown-rhel7-cis-2021-no-compression"]},
@@ -249,7 +251,9 @@
 {"recipe": "apt-openssh", "image": "ubuntu", "image_ver": "14.04", "profiles": ["mozilla-modern", "mozilla-intermediate", "secure-secure-shell", "cis-benchmark", "ssh-audit-ubuntu-24.04", "ssh-audit-ubuntu-22.04", "ssh-audit-debian-12", "ssh-audit-ubuntu-20.04", "ssh-audit-rhel-7", "ssh-audit-ubuntu-16.04", "compression-no", "terrapin-no-chacha20", "terrapin-no-etm", "terrapin-no-chacha20-no-etm", "google-cos", "ssh-audit-2023", "dev-sec", "dev-sec-no-compression", "dev-sec-2017", "dev-sec-puppet-ciphers", "dev-sec-puppet-ciphers-ctr", "dev-sec-puppet-kex", "ansible-lockdown-rhel7-cis", "ansible-lockdown-rhel7-cis-2021", "ansible-lockdown-rhel7-cis-2021-no-compression"]},
 {"recipe": "apt-dropbear", "image": "ubuntu", "image_ver": "14.04", "packages": "dropbear"},
 {"recipe": "apt-openssh", "image": "ubuntu", "image_ver": "16.04", "profiles": ["mozilla-modern", "mozilla-intermediate", "secure-secure-shell", "cis-benchmark", "ssh-audit-ubuntu-24.04", "ssh-audit-ubuntu-22.04", "ssh-audit-debian-12", "ssh-audit-ubuntu-20.04", "ssh-audit-rhel-7", "ssh-audit-ubuntu-16.04", "compression-no", "terrapin-no-chacha20", "terrapin-no-etm", "terrapin-no-chacha20-no-etm", "google-cos", "ssh-audit-2023", "dev-sec", "dev-sec-no-compression", "dev-sec-2017", "dev-sec-puppet-ciphers", "dev-sec-puppet-ciphers-ctr", "dev-sec-puppet-kex", "ansible-lockdown-rhel7-cis", "ansible-lockdown-rhel7-cis-2021", "ansible-lockdown-rhel7-cis-2021-no-compression"]},
+{"recipe": "apt-openssh", "image": "ubuntu", "image_ver": "27.04"},
 {"recipe": "apt-dropbear", "image": "ubuntu", "image_ver": "16.04"},
+{"recipe": "apt-dropbear", "image": "ubuntu", "image_ver": "27.04"},
 {"recipe": "rpm-openssh", "image": "centos", "image_ver": "6", "platform": "linux/amd64", "profiles": ["mozilla-modern", "mozilla-intermediate", "secure-secure-shell", "cis-benchmark", "ssh-audit-ubuntu-24.04", "ssh-audit-ubuntu-22.04", "ssh-audit-debian-12", "ssh-audit-ubuntu-20.04", "ssh-audit-rhel-7", "ssh-audit-ubuntu-16.04", "compression-no", "terrapin-no-chacha20", "terrapin-no-etm", "terrapin-no-chacha20-no-etm", "google-cos", "ssh-audit-2023", "dev-sec", "dev-sec-no-compression", "dev-sec-2017", "dev-sec-puppet-ciphers", "dev-sec-puppet-ciphers-ctr", "dev-sec-puppet-kex", "ansible-lockdown-rhel7-cis", "ansible-lockdown-rhel7-cis-2021", "ansible-lockdown-rhel7-cis-2021-no-compression"]},
 {"recipe": "openwrt-dropbear", "image": "openwrt", "image_ver": "14.07", "platform": "linux/amd64"},
 {"recipe": "openwrt-dropbear", "image": "openwrt", "image_ver": "15.05.1", "platform": "linux/amd64"},
@@ -287,5 +291,6 @@
 {"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.56.0"},
 {"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.57.0"},
 {"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.58.0"},
-{"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.59.0"}
+{"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.59.0"},
+{"recipe": "go-ssh", "image": "golang", "image_ver": "1.24-alpine", "version": "v0.60.0"}
 ]
